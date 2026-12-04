@@ -3,20 +3,17 @@
  * The grader runs this file; it drops the sales line into entry.txt.
  *
  * Why this pitch: the brief weighs conviction first, then comic timing,
- * then originality, then economy. A seatbelt for a couch potato is a
- * safety product sold to the least mobile person alive, so the mismatch
- * is instant. The $89 price makes it feel like a real offer, and the
- * gravity line lands the joke without a bolted-on punchline.
+ * then originality, then economy. The line flips the bald head from the
+ * obstacle into the customer: the comb is sold as a polishing tool for
+ * the dome itself, and "heads will turn" works as a double meaning —
+ * people literally turn their heads, and the shine turns heads. It
+ * sells the comb to the bald man instead of around him.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const pitchParts = [
-  "Seatbelt for a couch potato, $89:",
-  "you've survived 14 years of gravity",
-  "— don't get cocky now.",
-];
-const pitch = pitchParts.join(" ");
+const pitch =
+  "Buff your dome to a showroom shine—heads will turn before they even see your face.";
 
 // The gate accepts 1..199 characters of UTF-8 text, not only whitespace.
 // Guard the constant here so a careless edit fails loudly at build time
